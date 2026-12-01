@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400" role="img" aria-label="A cute fluffy arctic fox sitting with a pink heart speech bubble">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff0ef"/>
+      <stop offset="1" stop-color="#fbdcdd"/>
+    </linearGradient>
+    <linearGradient id="fur" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f2f8ff"/>
+      <stop offset="1" stop-color="#cbdcee"/>
+    </linearGradient>
+    <linearGradient id="tail" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#dce8f5"/>
+      <stop offset="1" stop-color="#9faec7"/>
+    </linearGradient>
+  </defs>
+
+  <!-- pastel backdrop -->
+  <circle cx="200" cy="205" r="172" fill="url(#bg)"/>
+  <circle cx="200" cy="205" r="172" fill="none" stroke="#f7cfd2" stroke-width="3"/>
+
+  <!-- fluffy tail behind the body -->
+  <path d="M268 272 C330 262 366 300 350 344 C337 380 276 372 246 336 C230 317 240 281 268 272 Z" fill="url(#tail)" stroke="#7d8bab" stroke-width="3"/>
+  <path d="M330 290 C356 310 352 345 328 358 C344 338 338 310 320 296 Z" fill="#f4f8ff" opacity="0.9"/>
+
+  <!-- body -->
+  <ellipse cx="198" cy="278" rx="92" ry="80" fill="url(#fur)" stroke="#7d8bab" stroke-width="3"/>
+  <ellipse cx="198" cy="292" rx="62" ry="58" fill="#f7fbff" opacity="0.85"/>
+
+  <!-- front paws -->
+  <ellipse cx="162" cy="344" rx="29" ry="18" fill="#dce7f4" stroke="#7d8bab" stroke-width="3"/>
+  <ellipse cx="232" cy="344" rx="29" ry="18" fill="#dce7f4" stroke="#7d8bab" stroke-width="3"/>
+  <path d="M154 340 l0 7 M162 339 l0 8 M170 340 l0 7 M224 340 l0 7 M232 339 l0 8 M240 340 l0 7" stroke="#a6b4cc" stroke-width="2" stroke-linecap="round"/>
+
+  <!-- ears -->
+  <path d="M129 108 Q122 58 148 62 Q169 66 176 96 Z" fill="#b9cde2" stroke="#7d8bab" stroke-width="3"/>
+  <path d="M271 108 Q278 58 252 62 Q231 66 224 96 Z" fill="#b9cde2" stroke="#7d8bab" stroke-width="3"/>
+  <path d="M140 103 Q137 76 151 78 Q162 80 166 98 Z" fill="#f2cdd6"/>
+  <path d="M260 103 Q263 76 249 78 Q238 80 234 98 Z" fill="#f2cdd6"/>
+
+  <!-- head with fluffy cheeks -->
+  <path d="M200 78
+           C258 78 292 116 292 158
+           C292 178 284 194 272 204
+           L280 220 L258 216 L246 230 L226 220 L200 232
+           L174 220 L154 230 L142 216 L120 220 L128 204
+           C116 194 108 178 108 158
+           C108 116 142 78 200 78 Z"
+        fill="url(#fur)" stroke="#7d8bab" stroke-width="3" stroke-linejoin="round"/>
+
+  <!-- forehead tufts -->
+  <path d="M184 92 q8 -12 16 0 q8 -12 16 0" fill="none" stroke="#a9bfd6" stroke-width="3" stroke-linecap="round"/>
+
+  <!-- eyes -->
+  <ellipse cx="169" cy="156" rx="13" ry="16" fill="#3b1636"/>
+  <ellipse cx="231" cy="156" rx="13" ry="16" fill="#3b1636"/>
+  <circle cx="173" cy="150" r="4.5" fill="#ffffff"/>
+  <circle cx="235" cy="150" r="4.5" fill="#ffffff"/>
+  <circle cx="166" cy="162" r="2" fill="#ffffff" opacity="0.8"/>
+  <circle cx="228" cy="162" r="2" fill="#ffffff" opacity="0.8"/>
+
+  <!-- blush -->
+  <ellipse cx="150" cy="179" rx="10" ry="6" fill="#a9c9ec" opacity="0.85"/>
+  <ellipse cx="250" cy="179" rx="10" ry="6" fill="#a9c9ec" opacity="0.85"/>
+
+  <!-- nose and smile -->
+  <ellipse cx="200" cy="180" rx="7" ry="5" fill="#3b1636"/>
+  <path d="M200 185 q-9 12 -18 3 M200 185 q9 12 18 3" fill="none" stroke="#7d8bab" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M200 185 l0 7" stroke="#7d8bab" stroke-width="2" stroke-linecap="round"/>
+
+  <!-- heart speech bubble -->
+  <circle cx="325" cy="92" r="30" fill="#ffffff" stroke="#f2c6c9" stroke-width="2"/>
+  <path d="M325 108 l-15 -15 a9 9 0 0 1 15 -10 a9 9 0 0 1 15 10 Z" fill="#f3899c"/>
+</svg>
