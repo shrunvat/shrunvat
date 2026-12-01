@@ -19,7 +19,7 @@
       <p><sub>Small projects. Real problems.</sub></p>
     </td>
     <td width="42%" align="center" valign="middle">
-      <img src="assets/arctic-fox.gif" width="200" alt="A pixel-art arctic fox blinking, wagging its tail, and popping a pink heart." />
+      <img src="assets/arctic-fox.gif" width="200" alt="A cute pixel-art arctic fox with a floating pink heart, blinking, winking, and wagging its tail." />
     </td>
   </tr>
 </table>
